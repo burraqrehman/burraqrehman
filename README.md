@@ -202,56 +202,6 @@ end
 
 <br/>
 
-<!-- ═══════════════════ 📊 GITHUB ANALYTICS ═══════════════════ -->
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=burraq-ur-rehman&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=38bdae&icon_color=38bdae&count_private=true&include_all_commits=true" alt="GitHub Stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=burraq-ur-rehman&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=38bdae&langs_count=8" alt="Top Languages"/>
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=burraq-ur-rehman&theme=tokyonight&hide_border=true&background=1a1b27&ring=38bdae&fire=38bdae&currStreakLabel=38bdae" alt="GitHub Streak"/>
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=burraq-ur-rehman&theme=tokyo-night&hide_border=true&bg_color=1a1b27&color=38bdae&line=38bdae&point=ffffff&area=true" width="95%" alt="Activity Graph"/>
-
-</div>
-
-<br/>
-
-<!-- ═══════════════════ 🏆 TROPHIES ═══════════════════ -->
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=burraq-ur-rehman&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=7" alt="GitHub Trophies"/>
-
-</div>
-
-<br/>
-
-<!-- ═══════════════════ 🐍 CONTRIBUTION SNAKE ═══════════════════ -->
-<!-- Requires the Platane/snk GitHub Action publishing to the `output` branch -->
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/burraq-ur-rehman/burraq-ur-rehman/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/burraq-ur-rehman/burraq-ur-rehman/output/github-contribution-grid-snake.svg"/>
-  <img src="https://raw.githubusercontent.com/burraq-ur-rehman/burraq-ur-rehman/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake"/>
-</picture>
-
-</div>
-
-<br/>
-
 <!-- ═══════════════════ 🎯 CURRENT FOCUS ═══════════════════ -->
 
 ## 🎯 Current Focus
