@@ -13,7 +13,7 @@
 <!-- ═══════════════════ ⌨️ ANIMATED TYPING HEADER ═══════════════════ -->
 
 <a href="https://github.com/burraq-ur-rehman">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=38BDAE&center=true&vCenter=true&width=650&lines=Senior+Ruby+on+Rails+Full+Stack+Engineer;3.5%2B+Years+Building+Scalable+SaaS+Products;React+%7C+PostgreSQL+%7C+AWS+%7C+Docker;AI+Integrations+%26+API+Architecture;Clean+Code.+Solid+Systems.+Shipped+Fast." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=38BDAE&center=true&vCenter=true&width=650&lines=Senior+Ruby+on+Rails+Full+Stack+Engineer;5%2B+Years+Building+Scalable+SaaS+Products;React+%7C+PostgreSQL+%7C+AWS+%7C+Docker;AI+Integrations+%26+API+Architecture;Clean+Code.+Solid+Systems.+Shipped+Fast." alt="Typing SVG" />
 </a>
 
 <br/>
@@ -26,7 +26,7 @@
 &nbsp;
 <img src="https://img.shields.io/badge/📍%20Lahore,%20Pakistan-1a1b27?style=for-the-badge" alt="Location"/>
 &nbsp;
-<img src="https://img.shields.io/badge/Experience-3.5%2B%20Years-38bdae?style=for-the-badge&labelColor=1a1b27" alt="Experience"/>
+<img src="https://img.shields.io/badge/Experience-5%2B%20Years-38bdae?style=for-the-badge&labelColor=1a1b27" alt="Experience"/>
 
 </div>
 
@@ -36,14 +36,14 @@
 
 ## 👨‍💻 Hello, World! I'm Burraq
 
-> **Senior Ruby on Rails Full Stack Engineer** crafting scalable, production-grade web applications for **3.5+ years** — from elegant Rails backends to snappy React frontends, and everything in between.
+> **Senior Ruby on Rails Full Stack Engineer** crafting scalable, production-grade web applications for **5+ years** — from elegant Rails backends to snappy React frontends, and everything in between.
 
 - 🔭 Currently building **SaaS applications & CRM systems** that scale
 - 🤖 Integrating **AI capabilities** into real-world products
 - 🌱 Leveling up in **MERN Stack, AI Agents, MCP & Advanced System Design**
 - ⚡ Obsessed with **clean architecture, background jobs & API performance**
 - 💬 Ask me about **Rails, React, PostgreSQL, Sidekiq, Docker & AWS**
-- 📫 Reach me at **m.hamzaalvi719@gmail.com**
+- 📫 Reach me at **burrraqdeveloper@gmail.com**
 
 <br/>
 
@@ -51,33 +51,52 @@
 
 ## 🚀 About Me
 
-```ruby
-class BurraqUrRehman < SeniorEngineer
-  def initialize
-    @role       = "Senior Ruby on Rails Full Stack Engineer"
-    @experience = "3.5+ years"
-    @location   = "Lahore, Pakistan 🇵🇰"
-  end
+<div align="center">
 
-  def daily_stack
-    {
-      backend:  ["Ruby on Rails", "FastAPI", "REST APIs", "Sidekiq"],
-      frontend: ["React", "JavaScript", "TypeScript"],
-      data:     ["PostgreSQL", "Redis"],
-      devops:   ["AWS", "Docker", "GitHub Actions"],
-      focus:    ["SaaS", "CRM Systems", "AI Integrations"]
-    }
-  end
+<table>
+  <tr>
+    <td align="right">💼 <b>Role</b></td>
+    <td>Senior Ruby on Rails Full Stack Engineer</td>
+  </tr>
+  <tr>
+    <td align="right">⏳ <b>Experience</b></td>
+    <td>5+ Years</td>
+  </tr>
+  <tr>
+    <td align="right">📍 <b>Location</b></td>
+    <td>Lahore, Pakistan 🇵🇰</td>
+  </tr>
+  <tr>
+    <td align="right">⚙️ <b>Backend</b></td>
+    <td>Ruby on Rails · FastAPI · REST APIs · Sidekiq</td>
+  </tr>
+  <tr>
+    <td align="right">🎨 <b>Frontend</b></td>
+    <td>React · JavaScript · TypeScript</td>
+  </tr>
+  <tr>
+    <td align="right">🗄️ <b>Data</b></td>
+    <td>PostgreSQL · Redis</td>
+  </tr>
+  <tr>
+    <td align="right">☁️ <b>DevOps</b></td>
+    <td>AWS · Docker · GitHub Actions</td>
+  </tr>
+  <tr>
+    <td align="right">🎯 <b>Focus</b></td>
+    <td>SaaS Applications · CRM Systems · AI Integrations</td>
+  </tr>
+  <tr>
+    <td align="right">🌱 <b>Learning</b></td>
+    <td>MERN Stack · AI Agents · MCP · Advanced System Design</td>
+  </tr>
+  <tr>
+    <td align="right">💡 <b>Motto</b></td>
+    <td><i>"Build it right. Build it to scale. Ship it."</i></td>
+  </tr>
+</table>
 
-  def currently_learning
-    ["MERN Stack", "AI Agents", "MCP", "Advanced System Design"]
-  end
-
-  def motto
-    "Build it right. Build it to scale. Ship it."
-  end
-end
-```
+</div>
 
 <br/>
 
@@ -244,7 +263,7 @@ end
 
 <div align="center">
 
-<a href="https://your-portfolio-url.com">
+<a href="https://portfolio-red-three-ckgrfa7c8j.vercel.app/">
   <img src="https://img.shields.io/badge/🌐%20Portfolio-1a1b27?style=for-the-badge&logoColor=38bdae" alt="Portfolio"/>
 </a>
 &nbsp;
@@ -252,7 +271,7 @@ end
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg==" alt="LinkedIn"/>
 </a>
 &nbsp;
-<a href="mailto:m.hamzaalvi719@gmail.com">
+<a href="mailto:burrraqdeveloper@gmail.com">
   <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 &nbsp;
